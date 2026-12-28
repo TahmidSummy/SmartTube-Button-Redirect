@@ -1,0 +1,13 @@
+.gradle/
+.kotlin/
+.idea/
+build/
+local.properties
+*.iml
+*.apk
+*.jks
+*.keystore
+captures/
+test-evidence/
+SETUP.md
+HANDOFF.md
